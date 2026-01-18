@@ -1,0 +1,31 @@
+name: MiddleFree
+options:
+  deploymentTarget:
+    macOS: "13.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.middlefree.MiddleFree
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+    SWIFT_VERSION: 5.10
+
+targets:
+  MiddleFree:
+    type: application
+    platform: macOS
+    sources:
+      - path: MiddleFree
+    resources:
+      - path: MiddleFree/Assets.xcassets
+    info:
+      path: MiddleFree/Info.plist
+      properties:
+        CFBundleName: MiddleFree
+        CFBundleDisplayName: MiddleFree
+        LSUIElement: true
+        NSHighResolutionCapable: true
+        NSPrincipalClass: NSApplication
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: MiddleFree/Info.plist
